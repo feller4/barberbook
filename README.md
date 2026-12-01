@@ -20,15 +20,10 @@ Web para reservar citas en una barbería. Es mi Proyecto Intermodular de 2.º de
 
 ## Qué hay en el repositorio
 
-- `prototipo/` → prototipo de la web para probar las pantallas
 - `database/` → script SQL para crear la base de datos
 - `docs/` → documentos de la 1.ª entrega
 
-El proyecto de Laravel lo subiré cuando empiece el primer sprint, en diciembre.
-
-## Cómo probar el prototipo
-
-Abre `prototipo/index.html` en el navegador y entra con una de las cuentas de prueba (cliente, barbero o administrador).
+El prototipo y el proyecto de Laravel los subiré en la próxima entrega.
 
 ## Cómo crear la base de datos
 
